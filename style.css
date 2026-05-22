@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    width: auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(19, 19, 83);
+}
+
+#container{
+    width: 600px;
+    background-color: white;
+    height: auto;
+    border-radius: 15px;
+}
+
+h2{
+    margin-top: 38px;
+    margin-left: 45px;
+    font-size: 23px;
+}
+
+/* remove border so that there will be thinnest 
+because <hr> already has a border by default */
+hr{
+    margin-left: 45px;
+    border: none;
+    width: 507px;
+    height: 1px;
+    background-color: gray;
+    
+}
+
+
+p{
+    margin-left: 45px;
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight:600;
+}
+
+.answer{
+    width: 400px;
+    margin-left: 45px;
+    width: 507px;
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1.2px solid rgb(138, 138, 138);
+    margin-bottom: 25px;
+    text-align: left;
+    /* move the text in the button to left */
+    padding-left: 20px;
+    transition: background-color 0.5s ease;
+    /* transition always in the answer not hover */
+}
+
+/* if button disabled , hover doesnt work */
+.answer:hover:not([disabled]){
+    background-color: rgb(35, 35, 35);
+    cursor: pointer;
+    color: white;
+
+}
+
+.answer:disabled{
+    cursor: no-drop;
+}
+
+#next{
+    width: 150px;
+    height: 38px;
+    margin-left: 240px;
+    margin-top: 15px;
+    margin-bottom: 45px;
+    color: white;
+    border: none;
+    background-color: rgb(38, 38, 120);
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#next:hover{
+    background-color: rgb(46, 46, 156);
+}
+
+.correct{
+    background-color: rgb(32, 132, 32);
+    color: white;
+}
+
+.incorrect{
+    background-color:rgb(193, 15, 15);
+    color: white;
+}
+
+#answerContainer{
+    margin-bottom: 25px;
+}
+
